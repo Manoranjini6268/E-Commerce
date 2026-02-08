@@ -1,0 +1,75 @@
+.stripe-checkout-container {
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.stripe-checkout-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.stripe-loading {
+  text-align: center;
+  padding: 40px 20px;
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+.payment-message {
+  padding: 12px;
+  background: #fee2e2;
+  border: 1px solid #fca5a5;
+  border-radius: 8px;
+  color: #dc2626;
+  font-size: 0.88rem;
+  text-align: center;
+}
+
+.stripe-pay-button {
+  width: 100%;
+  padding: 14px 24px;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.3);
+}
+
+.stripe-pay-button:hover:not(:disabled) {
+  background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.4);
+}
+
+.stripe-pay-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.stripe-pay-button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+/* Stripe Elements styling overrides */
+.stripe-checkout-form .StripeElement {
+  padding: 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: white;
+}
+
+.stripe-checkout-form .StripeElement--focus {
+  border-color: #0f172a;
+  box-shadow: 0 0 0 3px rgba(15, 23, 42, 0.1);
+}
+
+.stripe-checkout-form .StripeElement--invalid {
+  border-color: #dc2626;
+}
